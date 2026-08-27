@@ -27,28 +27,37 @@ FastAPI · Node.js · Express · REST APIs · PostgreSQL
 AWS · Docker · Terraform · Linux · Git
 
 ### Frontend
-React · Next.js
+React · React Native
 
 ## 📌 Featured Projects
 
 - **KeralAim** — AI-powered government scheme discovery platform
 - **Pneumonia X-Ray Classification** — Deep learning image classification
-- **Production Backend** — FastAPI, PostgreSQL, Docker and AWS
-- **RAG Assistant** — LLM-powered document question answering
+- **Heart disease prediction** — FastAPI, React , Node.js, Different classification models (RF,LC,SVM,GB)
+- **SkillFlow** — AI-powered roadmap generator with embedded video player , quizzes and certificates 
 
 ## 🎓 Education
 
 **MCA — Artificial Intelligence & Machine Learning**
 
+**Bsc — Computer Science**
+
 ## 🏢 Experience
 
-**Accenture — Production / Infrastructure Support**
+**AdIf** 
+
+**Uptoskills — Full stack developer intern**
+
+Lead a team of 70 interns to create a AI resume builder website .
+Mange new project planning , design and initial implementation
+
+**Accenture —  Infrastructure Managment Associate** 
 
 Worked with Linux, JBoss/Tomcat, production systems,
 troubleshooting, incident management and automation.
 
 ## 🔗 Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL) ·
+[LinkedIn](https://www.linkedin.com/in/krishna-darsh-ek/) ·
 [Portfolio](YOUR_PORTFOLIO_URL) ·
-[Email](mailto:YOUR_EMAIL)
+[Email](mailto:krishnadek2002@gmail.com)
