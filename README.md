@@ -43,8 +43,7 @@ React · React Native
 **Bsc — Computer Science**
 
 ## 🏢 Experience
-
-**AdIf** 
+ 
 
 **Uptoskills — Full stack developer intern**
 
